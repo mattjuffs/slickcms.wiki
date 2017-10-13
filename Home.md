@@ -1,1 +1,1 @@
-Welcome to the slickcms wiki!
+Welcome to the SlickCMS wiki!
